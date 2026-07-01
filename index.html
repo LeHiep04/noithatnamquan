@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nam Quân Interior</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="top-header">
+      <div class="container h-100">
+        <div class="d-flex h-100 align-items-center justify-content-between gap-3">
+          <a class="brand-logo" href="#" aria-label="Nam Quân">
+            <img src="assets/Frame 5.png" alt="Nam Quân" onerror="this.style.display='none'">
+          </a>
+
+          <div class="quick-actions d-flex align-items-center">
+            <a class="quick-link" href="#">
+              <i class="bi bi-person-circle" aria-hidden="true"></i>
+              <span>Thao Uyen</span>
+            </a>
+            <a class="quick-link" href="#">
+              <i class="bi bi-cart3" aria-hidden="true"></i>
+              <span>Giỏ hàng</span>
+            </a>
+            <a class="quick-link" href="#">
+              <i class="bi bi-bell" aria-hidden="true"></i>
+              <span>Thông báo</span>
+            </a>
+            <a class="quick-link" href="#">
+              <i class="bi bi-headset" aria-hidden="true"></i>
+              <span>Liên hệ và hỗ trợ</span>
+            </a>
+            <div class="lang-switch" aria-label="Chọn ngôn ngữ">
+              <button class="active" type="button">VN</button>
+              <button type="button">EN</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/banner-poster.jpg">
+          <source src="assets/0608.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-inner">
+          <div class="container">
+            <div class="hero-nav-row row align-items-start align-items-lg-center pt-3 pt-lg-0">
+              <div class="col-lg-7">
+                <nav class="main-nav d-flex align-items-center" aria-label="Điều hướng chính">
+                  <a href="#">Trang chủ</a>
+                  <a href="#">Sản phẩm</a>
+                  <a href="#">Bộ sưu tập</a>
+                  <a href="#">Dự án</a>
+                  <a href="#">Tin tức</a>
+                  <a href="#">Liên hệ</a>
+                </nav>
+              </div>
+
+              <div class="col-lg-5 d-flex justify-content-lg-end">
+                <form class="search-box" role="search">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                  <input class="form-control" type="search" placeholder="Tìm kiếm" aria-label="Tìm kiếm">
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div class="container mt-auto">
+            <div class="hero-content">
+              <h1 class="hero-title">Mỗi không gian<br>Một câu chuyện riêng</h1>
+              <p class="hero-copy">Kiến tạo không gian sống tinh tế với những giải pháp nội thất hiện đại, hài hòa giữa thẩm mỹ, công năng và cảm hứng sống.</p>
+              <a class="hero-link" href="#">
+                Khám phá ngay
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-section" aria-label="Danh mục sản phẩm">
+        <div class="container">
+          <div class="category-strip">
+            <a class="category-card" href="#">
+              <img src="assets/sofa.jpg" alt="Sofa" onerror="this.style.display='none'">
+              <span>Sofa</span>
+            </a>
+
+            <a class="category-card" href="#">
+              <img src="assets/ghe.jpg" alt="Ghế" onerror="this.style.display='none'">
+              <span>Ghế</span>
+            </a>
+
+            <a class="category-card" href="#">
+              <img src="assets/ban.jpg" alt="Bàn và Tủ" onerror="this.style.display='none'">
+              <span>Bàn &amp; Tủ</span>
+            </a>
+
+            <a class="category-card" href="#">
+              <img src="assets/giuong.jpg" alt="Giường" onerror="this.style.display='none'">
+              <span>Giường</span>
+            </a>
+
+            <a class="category-card" href="#">
+              <img src="assets/ngoaitroi.jpg" alt="Ngoài trời" onerror="this.style.display='none'">
+              <span>Ngoài trời</span>
+            </a>
+
+            <a class="category-card" href="#">
+              <img src="assets/vanphong.jpg" alt="Văn phòng" onerror="this.style.display='none'">
+              <span>Văn phòng</span>
+            </a>
+
+            <a class="category-card" href="#">
+              <img src="assets/trangtri.jpg" alt="Trang trí" onerror="this.style.display='none'">
+              <span>Trang trí</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-section" aria-label="Giới thiệu Nam Quân">
+        <div class="container">
+          <div class="intro-layout">
+            <div class="intro-large-image">
+              <img src="assets/to.jpg" alt="Không gian phòng khách Nam Quân" onerror="this.style.display='none'">
+            </div>
+
+            <div class="intro-side">
+              <div class="intro-small-image">
+                <img src="assets/nho.jpg" alt="Sofa xanh trong không gian nội thất" onerror="this.style.display='none'">
+              </div>
+            </div>
+
+            <article class="intro-card">
+              <h2>Kiến tạo không gian sống đẳng cấp</h2>
+              <p>Nam Quân là đơn vị cung cấp giải pháp nội thất toàn diện, mang đến những sản phẩm chất lượng cao cùng trải nghiệm không gian sống đẳng cấp. Với sự chỉn chu trong từng chi tiết, chúng tôi đồng hành cùng khách hàng kiến tạo những giá trị bền vững cho tổ ấm và công trình.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="flash-sale-section" aria-label="Flash sale nội thất">
+        <div class="container">
+          <div class="flash-sale-head">
+            <div>
+              <h2>Flash sale nội thất</h2>
+              <div class="sale-tabs" role="tablist" aria-label="Khung giờ flash sale">
+                <button class="sale-tab active" type="button">12 - 15h 05/06</button>
+                <button class="sale-tab" type="button">20 - 22h 05/06</button>
+              </div>
+            </div>
+
+            <div class="countdown-wrap" data-countdown="flash-sale">
+              <span>Bắt đầu sau</span>
+              <div class="countdown-boxes" aria-label="Đồng hồ đếm ngược">
+                <strong data-countdown-days>01</strong>
+                <em>:</em>
+                <strong data-countdown-hours>23</strong>
+                <em>:</em>
+                <strong data-countdown-minutes>59</strong>
+                <em>:</em>
+                <strong data-countdown-seconds>59</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 g-lg-4" id="flash-sale-products"></div>
+        </div>
+      </section>
+
+
+
+        <section class="new-product-section py-5">
+            <div class="container">
+
+                <div class="d-flex justify-content-between align-items-end">
+                    <ul class="nav nav-tabs border-0">
+                        <li class="nav-item">
+                            <button class="nav-link active product-tab">
+                                Hàng mới về
+                            </button>
+                        </li>
+
+                        <li class="nav-item">
+                            <button class="nav-link product-tab">
+                                Bán chạy
+                            </button>
+                        </li>
+                    </ul>
+
+                    <a href="#" class="text-dark fw-bold text-decoration-none">
+                        Xem tất cả
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="product-wrapper p-4 p-lg-5">
+
+                    <div class="row g-4" id="new-products"></div>
+
+                </div>
+
+            </div>
+        </section>
+    <section class="showroom-section py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="showroom-title">
+                    MỖI KHÔNG GIAN MỘT CÂU CHUYỆN
+                </h2>
+
+                <h3 class="showroom-subtitle">
+                    PHÒNG TRƯNG BÀY NAM QUÂN
+                </h3>
+            </div>
+            <ul class="nav nav-pills showroom-nav justify-content-center mb-4">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Tất cả</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Phòng khách</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Phòng ngủ</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Bếp</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Văn phòng</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Decor</a>
+                </li>
+
+            </ul>
+            <div class="filter-bar mb-4">
+
+              <button class="btn btn-filter active">
+                  <i class="bi bi-funnel"></i>
+                  Bộ lọc
+              </button>
+
+              <button class="btn btn-filter">Loại sản phẩm</button>
+              <button class="btn btn-filter">Giá</button>
+              <button class="btn btn-filter">Phong cách</button>
+              <button class="btn btn-filter">Màu sắc</button>
+              <button class="btn btn-filter">Chất liệu</button>
+              <button class="btn btn-filter">Kích thước</button>
+              <button class="btn btn-filter">Thương hiệu</button>
+
+          </div>
+            
+            <div class="row g-3" id="showroom-products"></div>
+            
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-success px-5">
+                    Xem tất cả
+                </a>
+            </div>
+
+            </div>
+    </section>
+    <section class="collection-section py-5">
+        <div class="container">
+
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-4">
+                    <div class="collection-card">
+                        <img src="assets/bst1.jpg" class="img-fluid" alt="">
+                        <div class="collection-overlay">
+                            <h3>BST MODERN LIVING</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="collection-card">
+                        <img src="assets/bst2.jpg" class="img-fluid" alt="">
+                        <div class="collection-overlay">
+                            <h3>BST LUXURY</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="collection-card">
+                        <img src="assets/bst3.jpg" class="img-fluid" alt="">
+                        <div class="collection-overlay">
+                            <h3>BST MINIMALIST</h3>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="featured-room">
+
+                <video
+                    class="w-100 featured-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline>
+                    <source src="assets\0_High_Art_3840x2160.mp4" type="video/mp4">
+                </video>
+
+            </div>
+
+        </div>
+    </section>
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-check2-circle"></i>
+                    </div>
+
+                    <h3>Cam kết chính hãng</h3>
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-check2-circle"></i>
+                    </div>
+
+                    <h3>Giao hàng miễn phí</h3>
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="bi bi-check2-circle"></i>
+                    </div>
+
+                    <h3>Đổi trả 7 ngày</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--NEWS-->
+    <section class="news-section">
+
+        <div class="container">
+
+            <div class="section-title text-center mb-5">
+                <h2>TIN TỨC</h2>
+            </div>
+
+            <div class="row g-4" id="news-container">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/news.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/render.js"></script>
+    
+  </body>
+</html>
